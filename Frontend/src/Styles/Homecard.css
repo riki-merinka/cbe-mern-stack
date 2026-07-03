@@ -1,0 +1,39 @@
+.homeCard-contanaier {
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    height: 200px;
+    margin: 5px 10px;
+    padding: 10px 5px;
+    padding-bottom: 80px;
+
+
+}
+.logo_contanaier {
+display: flex;
+gap: 5px;
+align-items: center;
+
+}
+.moto {
+display: flex;
+flex-direction: column;
+}
+.moto span:nth-child(1){
+    color:rgb(203, 153, 45) ;
+}
+.br{
+    font-size: 2rem;
+    font-weight: bold;
+}
+h2{
+    text-align: center;
+}
+.account-container span{
+    color: goldenrod;
+}
+.card-bottom{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}

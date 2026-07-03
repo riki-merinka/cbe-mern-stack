@@ -1,0 +1,38 @@
+.parente{
+    display: flex;
+    background-color: rgb(225, 234, 225);
+
+}
+.contact{
+    display: flex;
+    gap: 10px;
+    }
+.contact:hover{
+    background-color: rgb(228, 221, 221);
+    cursor: pointer;
+}
+.profilePic{
+    width: 40px;
+    height: 40px;
+    background-color: aquamarine;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:white;
+}
+.right{
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+    width: 25%;
+}
+.top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    }
+.display-screen{
+    width: 75%;
+    background-color: rgba(105, 141, 105, 0.934);
+}    

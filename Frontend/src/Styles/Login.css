@@ -1,0 +1,82 @@
+.login-container{
+    padding: 40px 15px;
+}
+
+.language{
+
+    display: flex;
+    justify-content: end;
+    gap: 5px;
+}
+.language,
+.language button {
+    color:  #721c80;
+    border: none;
+    background-color: transparent;
+}
+.login-form-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 1.2rem;
+}
+.login-form-container p {
+    font-size: 1.4rem;
+}
+.logo{
+    background-color: white;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 2px 2px 3px 4px rgba(237,217, 255, 0.3rem);
+    position: relative;
+    right: 0;
+}
+.line {
+    border: 2px solid  #721c80;
+    width: 50px;
+}
+.welcome-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.welcome-container span {
+    color:  #721c80;
+}
+.login-input{
+    background-color: white;
+    padding: 1.3rem;
+    border: 1px solid rgb(230, 223, 223);
+    border-radius: 20px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+input[type="password"],input[type="tel"] {
+    border: none;
+}
+input[type="password"]:focus ,input[type="tel"]:focus{
+    outline: none;
+}
+.login-btn{
+    width: 100%;
+    border-radius: 100px;
+    padding: 1.3rem;
+    background-color: rgb(169, 95, 34);
+    border: none;
+    color: white;
+    font-size: 1.3rem;
+    font-weight: bold;
+
+
+}
+

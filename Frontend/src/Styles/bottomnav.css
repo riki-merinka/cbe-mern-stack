@@ -1,0 +1,29 @@
+.bottom-nav{
+    background-color:  #721c80;
+    height: 60px;
+    border-bottom-left-radius:100px ;
+    border-bottom-right-radius: 100px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: absolute;
+    bottom:0;
+     left: 50%;
+    transform: translateX(-50%); 
+    right: 0;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    width: 100%;
+    max-width: 430px;
+    
+    
+
+}
+.nav-link{
+    display: flex;
+    flex-direction: column;
+    color:#ffffff;
+    text-decoration: none;
+    align-items: center;
+    font-size: 12px;
+}

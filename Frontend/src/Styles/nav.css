@@ -1,0 +1,20 @@
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+
+}
+.nav-right button {
+    background-color:transparent;
+    border: none;
+}
+.icon {
+    color:  #721c80 ;
+    font-size: 1.3rem;
+}

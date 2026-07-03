@@ -1,0 +1,44 @@
+
+
+.serviece {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+.dot{
+    color:  #721c80;
+    width: 2rem;
+    height: 2rem;
+}
+.serviece span{
+    color:  #721c80;
+}
+.card{
+    width: 160px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    border: none;
+    box-shadow: 2px 4px 3px rgba(0,0,0, 0.2);
+    border-radius: 10px;
+}
+        
+.card-container{
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 10px; 
+  margin: 5px 10px;
+ 
+}
+.card h3{
+    font-size: 1.2rem;
+    font-weight: bold;
+
+}
+.icon{
+color:  #721c80;
+}
+/* .home-top */
